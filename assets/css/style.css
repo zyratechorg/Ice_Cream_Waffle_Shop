@@ -451,8 +451,15 @@ img {
 .newsletter-form .input-group {
   background: var(--white);
   border-radius: var(--border-radius-pill);
-  padding: 5px;
-  box-shadow: var(--shadow-soft);
+  padding: 4px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  transition: all var(--transition-normal);
+}
+
+.newsletter-form .input-group:focus-within {
+  box-shadow: 0 8px 25px rgba(255, 79, 135, 0.15);
+  border-color: rgba(255, 79, 135, 0.3);
 }
 
 .newsletter-form .form-control {
@@ -460,6 +467,7 @@ img {
   background: transparent;
   padding-left: 20px;
   box-shadow: none;
+  color: var(--text-color);
 }
 
 .newsletter-form .form-control:focus {
@@ -468,8 +476,10 @@ img {
 }
 
 .newsletter-form .btn {
-  border-radius: var(--border-radius-pill);
+  border-radius: var(--border-radius-pill) !important;
   padding: 10px 25px;
+  margin-left: 5px;
+  box-shadow: none;
 }
 
 .footer-bottom {
