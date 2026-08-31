@@ -61,6 +61,10 @@ body.dark-theme {
     --hero-overlay-2: rgba(26,18,14,0.95);
 }
 
+body.dark-theme .hero-section {
+    background: linear-gradient(135deg, var(--bg-color) 0%, var(--secondary-color) 100%);
+}
+
 body.dark-theme .hero-content-box {
     background: rgba(0, 0, 0, 0.65);
 }
@@ -105,7 +109,17 @@ body.dark-theme .auth-panel .social-btn:hover {
     background-color: rgba(255, 255, 255, 0.1);
 }
 
-@media (max-width: 1199.98px) { .navbar-collapse { background: var(--card-bg) !important; } }
+@media (max-width: 1199.98px) { 
+    body.dark-theme .navbar-collapse,
+    body.dark-theme .navbar-collapse.collapsing,
+    body.dark-theme .navbar-collapse.show { 
+        background: var(--bg-color) !important; 
+    } 
+}
+
+body.dark-theme .navbar-toggler-icon span {
+    background: var(--text-color) !important;
+}
 
 /* Fix eye icon border in dark mode */
 body.dark-theme .input-group-text.password-toggle {
